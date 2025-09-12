@@ -1,3 +1,8 @@
 {
-    "C_Cpp.default.compilerPath": "C:/Users/olofw/mingw64/bin/g++.exe"
+    "C_Cpp.default.compilerPath": "C:/Users/olofw/mingw64/bin/g++.exe",
+    "files.associations": {
+        "ostream": "cpp",
+        "array": "cpp",
+        "iostream": "cpp"
+    }
 }
